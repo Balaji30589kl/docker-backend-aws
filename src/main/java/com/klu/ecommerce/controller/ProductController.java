@@ -27,7 +27,7 @@ import com.klu.ecommerce.repository.ProductRepository;
 
 @RestController
 @RequestMapping("/api/products")
-@CrossOrigin(origins = "http://34.230.115.11:80")
+@CrossOrigin(origins = "http://52.201.238.50:80")
 public class ProductController {
 
     private final ProductRepository productRepository;
